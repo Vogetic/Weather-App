@@ -5,18 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="main.js" defer></script>
   </head>
   <body>
     <header>
       <h1>Weather App</h1>
-      <input type="text" name="" id="" placeholder="Enter a city" />
-      <button>Search</button>
+      <form class="search-form">
+        <input
+          type="text"
+          name="search"
+          id="search"
+          placeholder="Enter a city"
+        />
+        <button class="button">Search</button>
+      </form>
     </header>
     <main>
-      <article class="weather-outlook">
-        <section class="current-weather"></section>
-        <section class="hourly-outlook"></section>
-      </article>
+      <article class="weather-outlook"></article>
     </main>
     <footer>
       &copy; <time datetime="2026">2026</time> All rights reserved
